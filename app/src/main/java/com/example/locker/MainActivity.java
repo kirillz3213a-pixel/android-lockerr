@@ -1,7 +1,6 @@
 package com.example.locker;
 
 import android.app.Activity;
-import android.app.admin.DeviceAdminReceiver;
 import android.app.admin.DevicePolicyManager;
 import android.content.ComponentName;
 import android.content.Context;
@@ -27,6 +26,4 @@ public class MainActivity extends Activity {
             dpm.lockNow();
         }
     }
-
-    public static class AdminReceiver extends DeviceAdminReceiver {}
 }

@@ -12,7 +12,7 @@ public class BootReceiver extends BroadcastReceiver {
         if (Intent.ACTION_BOOT_COMPLETED.equals(i.getAction())) {
             DevicePolicyManager dpm = (DevicePolicyManager)
                     ctx.getSystemService(Context.DEVICE_POLICY_SERVICE);
-            ComponentName admin = new ComponentName(ctx, MainActivity.AdminReceiver.class);
+            ComponentName admin = new ComponentName(ctx, AdminReceiver.class);
             if (dpm.isAdminActive(admin)) {
                 dpm.lockNow();
             }

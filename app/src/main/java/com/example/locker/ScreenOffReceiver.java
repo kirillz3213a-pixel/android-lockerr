@@ -11,7 +11,7 @@ public class ScreenOffReceiver extends BroadcastReceiver {
     public void onReceive(Context ctx, Intent i) {
         DevicePolicyManager dpm = (DevicePolicyManager)
                 ctx.getSystemService(Context.DEVICE_POLICY_SERVICE);
-        ComponentName admin = new ComponentName(ctx, MainActivity.AdminReceiver.class);
+        ComponentName admin = new ComponentName(ctx, AdminReceiver.class);
         if (dpm.isAdminActive(admin)) {
             dpm.lockNow();
         }
